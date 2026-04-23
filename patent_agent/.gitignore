@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.DS_Store
+output/*.md
+output/*.json
+output/*.html
+!output/.gitkeep
